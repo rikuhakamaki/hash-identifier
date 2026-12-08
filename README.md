@@ -26,23 +26,6 @@ This is my own hand-typed recreation of the [hash-identifier project](https://gi
 
 A raw 32-character hex string, for example, could be MD5, NTLM, MD4 or RIPEMD-128. The tool lists the most common one first as `medium` and the rest as `low`.
 
-## Requirements
-
-- Python 3.10 or newer
-- [rich](https://pypi.org/project/rich/)
-- [pytest](https://pypi.org/project/pytest/) (only for running the tests)
-
-## Installation
-
-```bash
-git clone https://github.com/rikuhakamaki/hash-identifier.git
-cd hash-identifier
-
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
 ## Usage
 
 ```bash
@@ -92,7 +75,6 @@ exit code: 1
 ## Running the tests
 
 ```bash
-pip install pytest
 pytest -v
 ```
 
